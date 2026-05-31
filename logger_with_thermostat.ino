@@ -56,15 +56,15 @@ void loop(){
 	//else
 	//	   digitalWrite(fan,  LOW);
 
-	Serial.print(      "Humidity: "    );
-	Serial.print(          h           );
-	Serial.print(        " %\t"        );
-	Serial.print(       "INDEX: "      );
+	Serial.print("Humidity: ");
+	Serial.print(h);
+	Serial.print(" %\t");
+	Serial.print("INDEX: ");
 	Serial.print(dht.computeHeatIndex());
-	Serial.print(       " *F\t"        );
-	Serial.print(     "Temperature"    );
-	Serial.print(          t           );
-	Serial.print(        " *F"         );
-  //Serial.print(       high_50        );
+	Serial.print(" *F\t");
+	Serial.print("Temperature");
+	Serial.print(t);
+	Serial.print(" *F");
+  //Serial.print(high_50);
 
 }
